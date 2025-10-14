@@ -1,0 +1,16 @@
+# Arduino IDE
+*.ino.build/
+build/
+.build/
+
+# IDE files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+*.log
